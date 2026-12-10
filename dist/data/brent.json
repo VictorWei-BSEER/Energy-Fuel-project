@@ -8,29 +8,9 @@
     "region": "Europe / North Sea",
     "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
   },
-  "fetchedAt": "2026-12-09T12:52:26.559598Z",
-  "observedAt": "2026-12-01",
+  "fetchedAt": "2026-12-10T04:14:57.323351Z",
+  "observedAt": "2026-12-08",
   "observations": [
-    {
-      "date": "2026-07-28",
-      "value": 85.51
-    },
-    {
-      "date": "2026-07-29",
-      "value": 91.95
-    },
-    {
-      "date": "2026-07-30",
-      "value": 91.91
-    },
-    {
-      "date": "2026-07-31",
-      "value": 96.95
-    },
-    {
-      "date": "2026-08-03",
-      "value": 88.9
-    },
     {
       "date": "2026-08-04",
       "value": 86.47
@@ -370,11 +350,31 @@
     {
       "date": "2026-12-01",
       "value": 98.28
+    },
+    {
+      "date": "2026-12-02",
+      "value": 101.81
+    },
+    {
+      "date": "2026-12-03",
+      "value": 99.52
+    },
+    {
+      "date": "2026-12-04",
+      "value": 96.89
+    },
+    {
+      "date": "2026-12-07",
+      "value": 95.19
+    },
+    {
+      "date": "2026-12-08",
+      "value": 101.36
     }
   ],
   "latest": {
-    "date": "2026-12-01",
-    "value": 98.28
+    "date": "2026-12-08",
+    "value": 101.36
   },
   "collection": {
     "method": "https",
@@ -382,8 +382,8 @@
     "detail": "Public reference observation; not an executable quote.",
     "limitations": "Different commodity and geography from USGC jet. Any jet-minus-Brent comparison is a cross-market indicative spread, not a refinery margin or executable arbitrage.",
     "transport": {
-      "sha256": "a24603817ad7a7f3ea79a40783390683a768775a977352d1b6855b87089d1c36",
-      "httpLastModified": "Wed, 02 Dec 2026 14:13:43 GMT"
+      "sha256": "ce12b075db48e6d0d0cdc5d2a617cdc4e4055ce9c50294164ea19dcd01c01b17",
+      "httpLastModified": "Wed, 09 Dec 2026 15:05:30 GMT"
     }
   },
   "staleAfterDays": 7
