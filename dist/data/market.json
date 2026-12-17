@@ -8,29 +8,9 @@
     "unit": "USD/US gallon",
     "frequency": "daily observations; published with a reporting lag"
   },
-  "fetchedAt": "2026-12-16T18:00:27.095670Z",
-  "observedAt": "2026-12-08",
+  "fetchedAt": "2026-12-17T00:13:18.528532Z",
+  "observedAt": "2026-12-15",
   "observations": [
-    {
-      "date": "2026-08-03",
-      "value": 3.506
-    },
-    {
-      "date": "2026-08-04",
-      "value": 3.322
-    },
-    {
-      "date": "2026-08-05",
-      "value": 3.361
-    },
-    {
-      "date": "2026-08-06",
-      "value": 3.519
-    },
-    {
-      "date": "2026-08-07",
-      "value": 3.445
-    },
     {
       "date": "2026-08-10",
       "value": 3.713
@@ -370,16 +350,36 @@
     {
       "date": "2026-12-08",
       "value": 2.958
+    },
+    {
+      "date": "2026-12-09",
+      "value": 2.935
+    },
+    {
+      "date": "2026-12-10",
+      "value": 2.872
+    },
+    {
+      "date": "2026-12-11",
+      "value": 2.748
+    },
+    {
+      "date": "2026-12-14",
+      "value": 2.74
+    },
+    {
+      "date": "2026-12-15",
+      "value": 2.712
     }
   ],
   "latest": {
-    "date": "2026-12-08",
-    "value": 2.958
+    "date": "2026-12-15",
+    "value": 2.712
   },
   "conversion": {
     "densityKgPerLitre": 0.8,
     "litresPerUsGallon": 3.785411784,
-    "usdPerTonne": 976.78,
+    "usdPerTonne": 895.54,
     "assumption": "Density of 0.8 kg/L is a model assumption, not a measured cargo specification."
   },
   "collection": {
@@ -388,8 +388,8 @@
     "detail": "Observed EIA public benchmark. Not a live, Asian, or airport executable quote.",
     "limitations": "US wholesale benchmark used only as an explicit proxy. Asian delivered differentials, logistics costs, capacities and demand remain model assumptions.",
     "transport": {
-      "sha256": "7a2d6e0cf4b53d34092f44722e7ac5731cd150b380a0042974ad62cb2c25a26c",
-      "httpLastModified": "Wed, 09 Dec 2026 15:05:04 GMT"
+      "sha256": "bfaba3d36691759956b870e1c601dd6dae517cf7716db00615e2629c3c22c629",
+      "httpLastModified": "Wed, 16 Dec 2026 14:05:38 GMT"
     }
   },
   "staleAfterDays": 7
