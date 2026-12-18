@@ -10,7 +10,7 @@
     "license": "Public Domain",
     "referencePage": "https://ourairports.com/data/"
   },
-  "fetchedAt": "2026-12-17T02:52:43.668187Z",
+  "fetchedAt": "2026-12-18T01:48:41.763205Z",
   "observedAt": null,
   "airports": [
     {
@@ -120,7 +120,7 @@
     "detail": "Actual coordinates from the official OurAirports GitHub dataset. No per-record observation timestamp is provided.",
     "limitations": "Community-maintained airport geometry only; does not establish inventory, fuel availability, demand, storage capacity, or airport contract prices.",
     "transport": {
-      "sha256": "59d6dd5e2caf6c7fe6ef44d7d61b2d8f5d98698cf3f9879437e55631a95b262e",
+      "sha256": "b5fc2447cbf57fcf6ab90c8008ccfa7af33d0bd995d0cd0d17d0ab13e0fbb363",
       "httpLastModified": null
     }
   }
