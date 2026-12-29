@@ -8,7 +8,7 @@
     "unit": "USD/US gallon",
     "frequency": "daily observations; published with a reporting lag"
   },
-  "fetchedAt": "2026-12-28T20:51:29.478576Z",
+  "fetchedAt": "2026-12-29T03:43:57.009619Z",
   "observedAt": "2026-12-22",
   "observations": [
     {
@@ -388,7 +388,7 @@
     "detail": "Observed EIA public benchmark. Not a live, Asian, or airport executable quote.",
     "limitations": "US wholesale benchmark used only as an explicit proxy. Asian delivered differentials, logistics costs, capacities and demand remain model assumptions.",
     "transport": {
-      "sha256": "5504e555ed00d17cb1481e8317c52dc09e6854fb9d76e751f3e2685911e0e22f",
+      "sha256": "ce471098b9efa7d3062446c66a93b2ca14052ffb0c7c969693182d3f1b535791",
       "httpLastModified": "Wed, 23 Dec 2026 14:13:37 GMT"
     }
   },
